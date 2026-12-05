@@ -86,3 +86,10 @@ This ensures you're working on the most current version of Lobe Chat. Stay fresh
 Thank you for making Lobe Chat even more magical. We can't wait to see what you create! 🌠
 
 Happy Coding! 🚀🦄
+
+## PR checks for this fork
+
+Run `scripts/ci-local.sh` with Bun in a clean checkout of the PR head. It runs
+the fork's lint, type checks, and coverage suite. Save the generated coverage
+with the validation record and publish the `test` status for the checked
+commit. Apply the fork's Codecov configuration when publishing coverage.
